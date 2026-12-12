@@ -54,7 +54,7 @@ Follow us on [LinkedIn](https://www.linkedin.com/company/tietech-innovations/) f
 ## 📊 Commit activity
 
 <!-- STATS:START -->
-In the last 56 days: **194** commits across **10/60** active repos (**59** private).
+In the last 56 days: **192** commits across **10/60** active repos (**59** private).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/commit-graph-dark.png">
@@ -63,23 +63,23 @@ In the last 56 days: **194** commits across **10/60** active repos (**59** priva
 
 **Most active repos**
 
-- `social-media-pipeline` -  66 commits
-- `minaya-backend` -  48 commits
-- `minaya-voice-agent` -  26 commits
-- `tietech-website` -  21 commits
+- `social-media-pipeline` -  60 commits
+- `minaya-backend` -  47 commits
+- `minaya-voice-agent` -  29 commits
+- `tietech-website` -  23 commits
 - `chatbot-saas` -  14 commits
 
 **Top contributors**
 
-- ZainMustafaaa -  96 commits
-- actions -  38 commits
-- abdullahumar2002 -  26 commits
+- ZainMustafaaa -  85 commits
+- actions -  42 commits
+- abdullahumar2002 -  28 commits
 - majidimtiaz3 -  22 commits
-- github-actions[bot] -  7 commits
+- tietech-content-bot -  7 commits
 
 **Primary languages**: `JavaScript`, `TypeScript`, `Python`, `Solidity`, `Kotlin`
 <!-- STATS:END -->
 
 <div align="center">
-<sub>Last updated: 2026-12-04 23:00 UTC</sub>
+<sub>Last updated: 2026-12-12 08:04 UTC</sub>
 </div>
